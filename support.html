@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - Clarity Journal</title>
+    <meta name="description" content="Get help with Clarity Journal - FAQ, contact support, and more">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <img src="app-icon.png" alt="Clarity Journal Logo" class="logo-img">
+                <span class="logo-text">Clarity Journal</span>
+            </div>
+        </header>
+
+        <div class="hero">
+            <h1>How can we help?</h1>
+            <p>Find answers and support for your mental wellness journey</p>
+        </div>
+
+        <main>
+            <section class="section">
+                <h2>Frequently Asked Questions</h2>
+
+                <div class="faq-item">
+                    <div class="faq-question">How do I start journaling?</div>
+                    <div class="faq-answer">
+                        Simply open the app and tap "Write" to create your first entry. You can write freely or use our
+                        guided prompts to help you reflect on your day.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">Is my data private and secure?</div>
+                    <div class="faq-answer">
+                        Yes! All your journal entries are stored locally on your device using Apple's secure encryption.
+                        We never see or store your personal writing. If you enable iCloud backup, your data is encrypted
+                        with your Apple ID.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">How does the streak system work?</div>
+                    <div class="faq-answer">
+                        Write at least one journal entry per day to maintain your streak. Your streak count is displayed
+                        on the main screen. If you miss a day, don't worry—just start again! Consistency matters more
+                        than perfection.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">Can I backup my entries?</div>
+                    <div class="faq-answer">
+                        Yes! Go to Settings > Backup to enable iCloud backup. Your entries will be securely synced to
+                        your iCloud account and restored if you reinstall the app or switch devices.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">How do I cancel my subscription?</div>
+                    <div class="faq-answer">
+                        Subscriptions are managed through your Apple ID. Go to iOS Settings > [Your Name] >
+                        Subscriptions to manage or cancel your Clarity Journal subscription.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">Can I export my journal entries?</div>
+                    <div class="faq-answer">
+                        Yes! Go to Settings > Export Data to download all your entries. You can export them as a text
+                        file or PDF for your records.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">The app isn't working correctly. What should I do?</div>
+                    <div class="faq-answer">
+                        Try these steps: 1) Force close and reopen the app, 2) Restart your device, 3) Check for app
+                        updates in the App Store. If issues persist, contact us using the form below.
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>Contact Support</h2>
+                <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="your@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required
+                            placeholder="Tell us how we can help..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+
+                <div class="direct-contact">
+                    <span>📧</span>
+                    <span>Prefer email? Contact us directly at <a
+                            href="mailto:support@clarityjournal.app">support@clarityjournal.app</a></span>
+                </div>
+            </section>
+
+            <section class="section" style="text-align: center;">
+                <h2>Download Clarity Journal</h2>
+                <p>Start your mental wellness journey today</p>
+                <a href="https://apps.apple.com/app/clarity-journal" class="app-store-badge">
+                    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                        alt="Download on the App Store">
+                </a>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>© 2026 Clarity Journal. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="index.html">Privacy Policy</a>
+                <a href="support.html">Support</a>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // FAQ Accordion functionality
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                item.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+
+</html>
